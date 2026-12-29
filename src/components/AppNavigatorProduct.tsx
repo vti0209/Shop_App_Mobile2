@@ -65,7 +65,7 @@ export default function AppNavigatorProduct() {
             options={{ title: 'Đăng ký' }}
           />
 
-          {/* Khách có thể mua sắm trước khi đăng nhập; tài khoản được xử lý trong tab riêng. */}
+          {/* Khách hàng không thể mua sắm khi chưa đăng nhập; tài khoản được xử lý trong tab riêng. */}
           <Stack.Screen
             name="CustomerTabs"
             component={CustomerTabNavigator}
